@@ -6,7 +6,7 @@ rédige, transcrit vos réunions sur votre ordinateur et se branche sur vos outi
 Confluence, Notion, Microsoft 365…). Elle fonctionne avec **votre abonnement GitHub Copilot**, **Claude
 Code**, une clé d'API Claude ou tout modèle compatible OpenAI.
 
-**[Télécharger la dernière version](https://github.com/ghostwan/mia-releases/releases/latest)** · macOS et Linux
+**[Télécharger la dernière version](https://github.com/ghostwan/mia-releases/releases/latest)** · macOS, Windows et Linux
 
 ![Mia résume l'article affiché, dans le panneau à droite de la page](docs/chat-page.png)
 
@@ -101,12 +101,16 @@ GitHub privé**. Les jetons et clés d'API ne sont jamais synchronisés.
    si vous le souhaitez, la synchronisation.
 5. Pour GitHub Copilot ou Claude Code, l'assistant vous fait télécharger les **outils de Mia** :
    - **macOS** : ouvrez `Mia-Outils-macOS.pkg`. Le paquet n'est pas encore signé : si macOS le bloque,
-     Réglages Système → Confidentialité et sécurité → « Ouvrir quand même ». Une fenêtre Terminal s'ouvre
-     ensuite pour vous connecter à GitHub.
+     Réglages Système → Confidentialité et sécurité → « Ouvrir quand même ».
+   - **Windows** : ouvrez `Mia-Outils-Windows.exe`. Il n'est pas encore signé : si Windows affiche « Windows a
+     protégé votre ordinateur », cliquez sur « Informations complémentaires » puis « Exécuter quand même ».
+     Désinstallation : Paramètres → Applications → « Outils de Mia ».
    - **Linux** : `sh mia-outils-linux.run` dans un terminal.
 
-   Ils installent la CLI GitHub Copilot (et Node.js si besoin) dans votre dossier personnel, et en option
-   la transcription locale des réunions (environ 1 Go). Revenez dans l'assistant et cliquez sur **Vérifier**.
+   L'installateur vous demande quels modèles installer (GitHub Copilot, Claude Code, ou les deux) et, en
+   option, la transcription locale des réunions (environ 1 Go). Il installe ce qui manque dans votre dossier
+   personnel (Node.js, CLI Copilot, Claude Code), sans droit administrateur, puis propose de vous connecter.
+   Revenez dans l'assistant et cliquez sur **Vérifier**.
 
 **Mise à jour** : remplacez le contenu du dossier `Mia` par la nouvelle version, puis cliquez sur ↻ dans
 `chrome://extensions`. Vos données sont conservées (elles sont liées à l'extension, pas au dossier).
@@ -122,7 +126,7 @@ décompressé en mode développeur est la seule voie hors Store.
 | Choix | Ce qu'il faut |
 |---|---|
 | **GitHub Copilot** (recommandé) | Un abonnement Copilot et les outils de Mia (CLI Copilot) |
-| **Claude Code** | Claude Code installé et connecté (abonnement Pro/Max ou clé), et les outils de Mia |
+| **Claude Code** | Un abonnement Claude Pro/Max (ou une clé) et les outils de Mia, qui installent Claude Code si besoin |
 | **API Claude** | Une clé de la Console Claude (facturée à l'usage) |
 | **GitHub Models** | Un jeton GitHub avec la permission « Models : lecture » |
 | **Compatible OpenAI** | Une passerelle d'entreprise, Ollama, LM Studio… |
@@ -141,14 +145,13 @@ décompressé en mode développeur est la seule voie hors Store.
 
 ## Navigateurs
 
-Mia fonctionne dans Chrome et les navigateurs basés sur Chromium (Edge, Brave, Arc, Dia), sur macOS et
-Linux. **Safari n'est pas pris en charge** : une extension Safari doit être livrée dans une application
+Mia fonctionne dans Chrome et les navigateurs basés sur Chromium (Edge, Brave, Arc, Dia), sur macOS,
+Windows et Linux. **Safari n'est pas pris en charge** : une extension Safari doit être livrée dans une application
 signée par Apple, et Safari n'a ni panneau latéral pour les extensions, ni accès libre aux outils de
 l'ordinateur (CLI Copilot, transcription), ni l'API de connexion aux comptes de Chrome. Un portage
 donnerait une version très réduite ; sur Mac, utilisez Mia dans Chrome à côté de Safari.
 
-Windows n'est pas testé : les outils de Mia (CLI Copilot, transcription) n'y ont pas d'installateur ; les
-modèles par clé d'API (Claude, GitHub Models, compatible OpenAI) devraient fonctionner sans eux.
+La prise en charge de Windows est récente : n'hésitez pas à signaler ce qui coince.
 
 ---
 
