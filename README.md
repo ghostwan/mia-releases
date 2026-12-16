@@ -62,19 +62,20 @@ tableau de bord), rangée dans « Mes pages », que vous pouvez faire retoucher,
 
 Mia enregistre une réunion (micro et, au besoin, le son d'un onglet Teams ou Meet), la transcrit **sur
 votre ordinateur** (NVIDIA Parakeet ou Canary, aucun son ne part sur Internet) et reconnaît qui parle
-d'après les voix apprises. Le compte rendu se rédige ensuite dans le chat, et se publie sur Confluence ou
-Notion après votre validation. `/reunions` interroge vos comptes rendus passés.
+d'après les voix apprises. Un lexique corrige vos noms et acronymes mal entendus. Le compte rendu se rédige
+ensuite dans le chat, et se publie sur Confluence ou Notion après votre validation. Posez vos questions sur
+vos réunions passées : Mia cherche dans les transcriptions et les comptes rendus.
 
 ### Modules pour le travail (facultatifs)
 <img src="docs/settings.png" alt="Réglages : fonctions et services" width="400" align="right">
 
 Sans rien cocher, Mia reste un assistant de navigation simple. Selon vos besoins :
 
-- **Liste de tâches** : to-do alimentée depuis le chat, vos mails et vos réunions (« Mia, rappelle-moi
-  de… » dicté pendant une réunion).
+- **Liste de tâches** : to-do alimentée depuis le chat, vos mails, Teams et vos réunions (« Mia, rappelle-moi
+  de… » dicté pendant une réunion), avec priorités, tâches en cours et « Traiter avec Mia ».
 - **Suivi de sprint** : brief du matin, fiches avant les réunions, capacité de l'équipe, notes de sprint.
-- **Services** : Jira (création de tickets validée), Confluence, Outlook et Teams, GitLab, Tempo, dépôts de
-  documents Git, BigQuery, Datadog.
+- **Services** : Jira (création de tickets validée), Confluence, Outlook et Teams, GitLab, Tempo, BigQuery,
+  Datadog.
 - **Connecteurs MCP** avec la CLI Copilot ou Claude Code : Work IQ (Microsoft 365), Atlassian, Notion,
   Google Workspace…
 
@@ -84,10 +85,25 @@ Toute écriture vers un service (ticket, page, publication) vous est soumise ava
 
 ![Liste de tâches de Mia](docs/todo.png)
 
+### Préparer vos réunions
+Le tableau de bord lit votre agenda (Microsoft 365, Work IQ, Google Agenda ou votre onglet Outlook) et, quelques
+minutes avant chaque réunion, prépare sa fiche : objectif, ce qu'on sait déjà (comptes rendus, tickets,
+messages), participants et points à aborder. Un clic lance l'enregistrement avec les bons participants.
+
+### Et aussi
+- **Dicter** au lieu de taper : le micro de la barre de saisie transcrit sur votre ordinateur.
+- **Favoris et suggestions** façon Dia : quelques lettres dans le champ de Mia ouvrent le bon favori ou le bon
+  site, sans appel au modèle.
+- **Lecture à voix haute** des réponses, avec une voix locale.
+- **Expérimental** (à activer dans les réglages) : suivi de sujets (« Mes sujets » : où en est chaque projet,
+  qui attend quoi), routines planifiées, surveillance d'une page, applications locales plus riches que les
+  pages, questions posées à Mia pendant une réunion enregistrée.
+
 ### Retrouver Mia sur vos autres ordinateurs
-Synchronisation facultative de vos conversations, pages, skills, mémoire et réglages, au choix dans
-**Google Drive** (dossier privé invisible), **Dropbox** (dossier « Applications/Mia Sync ») ou un **dépôt
-GitHub privé**. Les jetons et clés d'API ne sont jamais synchronisés.
+Synchronisation facultative dans **votre dépôt GitHub privé** : conversations, pages, skills, mémoire,
+réglages, favoris, transcriptions et comptes rendus (en Markdown, lisibles depuis votre mobile). À
+l'installation, Mia propose de restaurer vos réglages depuis ce dépôt. Les jetons, clés d'API et empreintes
+vocales n'y vont que si vous le cochez.
 
 ## Installation
 
