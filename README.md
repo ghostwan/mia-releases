@@ -86,18 +86,29 @@ Toute écriture vers un service (ticket, page, publication) vous est soumise ava
 ![Liste de tâches de Mia](docs/todo.png)
 
 ### Préparer vos réunions
+![Tableau de bord : les réunions du jour, la prochaine avec sa fiche prête](docs/dashboard.png)
+
 Le tableau de bord lit votre agenda (Microsoft 365, Work IQ, Google Agenda ou votre onglet Outlook) et, quelques
 minutes avant chaque réunion, prépare sa fiche : objectif, ce qu'on sait déjà (comptes rendus, tickets,
 messages), participants et points à aborder. Un clic lance l'enregistrement avec les bons participants.
+
+![Fiche de préparation d'une réunion : objectif, ce qu'on sait déjà, points à aborder](docs/meeting-prep.png)
+
+### Suivre vos sujets (expérimental)
+![Mes sujets : qui m'attend, qui j'attends, et la fiche de chaque sujet](docs/topics.png)
+
+Donnez à Mia les sujets que vous suivez (un nom, des mots-clés, des personnes) : elle tient pour chacun une fiche à
+jour d'après vos réunions, comptes rendus, tickets, pages et messages. Où il en est, qui vous attend, qui vous
+attendez, l'avancement par volet, les décisions et les blocages, chaque ligne avec sa source. À activer dans
+Réglages → Expérimental.
 
 ### Et aussi
 - **Dicter** au lieu de taper : le micro de la barre de saisie transcrit sur votre ordinateur.
 - **Favoris et suggestions** façon Dia : quelques lettres dans le champ de Mia ouvrent le bon favori ou le bon
   site, sans appel au modèle.
 - **Lecture à voix haute** des réponses, avec une voix locale.
-- **Expérimental** (à activer dans les réglages) : suivi de sujets (« Mes sujets » : où en est chaque projet,
-  qui attend quoi), routines planifiées, surveillance d'une page, applications locales plus riches que les
-  pages, questions posées à Mia pendant une réunion enregistrée.
+- **Expérimental** (à activer dans les réglages) : routines planifiées, surveillance d'une page, applications
+  locales plus riches que les pages, questions posées à Mia pendant une réunion enregistrée.
 
 ### Retrouver Mia sur vos autres ordinateurs
 Synchronisation facultative dans **votre dépôt GitHub privé** : conversations, pages, skills, mémoire,
